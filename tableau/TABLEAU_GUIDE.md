@@ -79,3 +79,10 @@ export, drop it in as `data/supply_chain_raw.csv` with matching column
 names (see the header row of `supply_chain_data.csv`) and re-point the
 Tableau data source; the calculated fields and dashboard layout above
 still apply unchanged.
+
+The version checked into this repo is a **150-row sample** (kept small
+for repo size). Run `python3 scripts/generate_data.py` locally to
+regenerate a larger dataset (defaults to 5,000 rows — edit `N` in the
+script for more/fewer) before building the Tableau workbook; more rows
+make every chart in this guide look fuller without changing any of the
+calculated fields or layout.

@@ -14,7 +14,7 @@ import numpy as np
 import pandas as pd
 
 RNG = np.random.default_rng(42)
-N = 10000
+N = 5000  # pass a different N below (or edit here) to regenerate a larger dataset
 
 REGIONS = ["North", "South", "East", "West", "Central"]
 CATEGORIES = {
